@@ -1,0 +1,58 @@
+## Important Details
+We have created a purposal that it's explained in the wiki page: [Beta Testing](https://github.com/labexp/osmtracker-fork/wiki/Beta-Testing). This functionality alows the download and instalation of custom layouts from the application. Currently, this layouts are stored in the [osmtracker-android-layouts](https://github.com/labexp/osmtracker-android-layouts) repository (wich is  taken as the default repository), however, any other repository that satisfy with the following structure will serve for such purpose.
+
+If you want to learn how to create a custom layout, you can visit the [OSMTracker wiki](https://github.com/labexp/osmtracker-android/wiki/) page, particularly, the [Custom buttons layouts](https://github.com/labexp/osmtracker-android/wiki/Custom-buttons-layouts) section. 
+
+## Files and Folders Structure in the Repository
+Custom Layouts created by users will be uploaded to this repository or another Github repository that follow the instructions below.
+
+**Note:** In the next representation we add some example Layouts (`name` and `name_2`) for a better explanation. 
+~~~
+layouts/...
+        name/...
+              es.xml
+              en.xml
+              icons/...   <-- it contains all the images of the Layout
+                     icon_1.png
+                     icon_2.png
+                     icon_3.png
+              readme.md   <-- Explanation of icons, purpose, etc. 
+        name_2/...
+               fr.xml
+               ge.xml
+               icons/...
+                     icon_1.png
+                     icon_2.png
+                     icon_3.png
+               readme.md
+        metadata/...
+                name.xml
+                name_2.xml
+README.md <-- This readme file is for the general repository              
+~~~  
+The `layouts` folder is the root directory where all other elements are stored (Layouts files, images, metadata files, etc).
+- `name/name_2` folders: these folders represent each Layout, the name of the folder is determinated by the name that each user places on their Layout. It contains the Layout file (es.xml and en.xml, in this case), the icon folder (icons) and a `readme.md` file. 
+
+- `es.xml/en.xml/fr.xml/ge.xml` files: these files are the Layout in their different languages, its name comes from the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code of the language in which the Layout is: Spanish (es), English (en), French (fr), among others.
+
+- `icons` folder: how its name says it, contains the icons/images of the Layout (regardless of the different languages). We recommend 250x250 pixels for its size.
+
+- `readme.md` file: This file contains a description of the files (for the repository purpose only) where the purpose of the Layouts is briefly explained and each of its buttons (its icons and their meaning). You can see an example `here`(insert link when already exist an example). 
+
+- `metadadata` folder: its contains metadata files (information) of each Layout
+
+- `name.xml/name_2.xml` file: Its is a file of information of each Layout (languages, description. place where is stored), clarify that it is only a `metadata` file for each Layout (regardless of the number of languages). 
+
+It contains the following data:
+~~~ 
+<metadata>
+    <option iso="es" name="Español"> {descripción de los objetos que se pueden mapear} </option>
+    <option iso="en" name="English"> {description of the objects you can map with it} </option>
+    <github username="myUser" repo="myRepo" branch="myBranch" />
+</metadata>
+~~~  
+- `username` says the **GitHub** username of the owner of the repository.
+- `repo` says the repository's name where the layouts are.
+- `branch` says in which branch the layouts are.
+
+Finally, the `README.md` file describes the repository and its purpose, besides, contains an index that points to each `readme.md` of each Layouts within the repository.  
