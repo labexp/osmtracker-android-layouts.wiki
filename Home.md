@@ -47,8 +47,8 @@ The `layouts` folder is the root directory where all other elements are stored (
 It contains the following data:
 ~~~ 
 <metadata>
-    <option iso="es" name="Español"> {descripción de los objetos que se pueden mapear} </option>
-    <option iso="en" name="English"> {description of the objects you can map with it} </option>
+    <option iso="es" name="Español"> descripción de los objetos que se pueden mapear </option>
+    <option iso="en" name="English"> description of the objects you can map with it </option>
     <github username="myUser" repo="myRepo" branch="myBranch" />
 </metadata>
 ~~~  
