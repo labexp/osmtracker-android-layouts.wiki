@@ -36,7 +36,7 @@ The `layouts` folder is the root directory where all other elements are stored (
 
 - `es.xml/en.xml/fr.xml/ge.xml` files: these files are the Layout in their different languages, its name comes from the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code of the language in which the Layout is: Spanish (es), English (en), French (fr), among others.
 
-- `icons` folder: how its name says it, contains the icons/images of the Layout (regardless of the different languages). We recommend 250x250 pixels for its size.
+- `icons` folder: how its name says it, contains the icons/images of the Layout (regardless of the different languages). We recommend 500x500 pixels for its size.
 
 - `readme.md` file: This file contains a description of the files (for the repository purpose only) where the purpose of the Layouts is briefly explained and each of its buttons (its icons and their meaning). You can see an example `here`(insert link when already exist an example). 
 
