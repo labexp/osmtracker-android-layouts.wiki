@@ -1,6 +1,6 @@
 # Custom Layouts Repository Structure
 
-We have created a purposal that it's explained in the wiki page: [Beta Testing](https://github.com/labexp/osmtracker-fork/wiki/Beta-Testing). This functionality allows the download and installation of custom layouts from the application. Currently, this layouts are stored in this [osmtracker-android-layouts](https://github.com/labexp/osmtracker-android-layouts) repository (which is taken as the default repository), however, any other repository that satisfies the following structure will work for such purpose.
+This functionality allows the download and installation of custom layouts from the application. Currently, this layouts are stored in this [osmtracker-android-layouts](https://github.com/labexp/osmtracker-android-layouts) repository (which is taken as the default repository), however, any other repository that satisfies the following structure will work for such purpose.
 
 If you want to learn how to create a custom layout, you can visit the [OSMTracker wiki](https://github.com/labexp/osmtracker-android/wiki/) page, particularly, the [Custom buttons layouts](https://github.com/labexp/osmtracker-android/wiki/Custom-buttons-layouts) section. 
 
