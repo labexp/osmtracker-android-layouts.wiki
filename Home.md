@@ -21,7 +21,7 @@ layouts/...
         name_2/...
                fr.xml
                ge.xml
-               name_2_icons/...
+               name_2_icons/...  
                      icon_1.png
                      icon_2.png
                      icon_3.png
@@ -36,7 +36,7 @@ The `layouts` folder is the root directory where all other elements are stored (
 
 - `es.xml/en.xml/fr.xml/ge.xml` files: these files are the Layout in their different languages, its name comes from the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code of the language in which the Layout is: Spanish (es), English (en), French (fr), among others.
 
-- `icons` folder: how its name says it, contains the icons/images of the Layout (regardless of the different languages). We recommend 500x500 or 300x300 pixels for its size.You can use the original [500x500](https://drive.google.com/drive/folders/1aSieLIgliv50JfldgAB3M39Mb0fccjsU?usp=sharing) or [300x300](https://drive.google.com/drive/folders/196ljPKGIgkISJTgDtZYB-0Ic---3ohiq?usp=sharing) icons, or you can create new images.
+- `icons` folder: how its name says it, contains the icons/images of the Layout (regardless of the different languages). We recommend 500x500 or 300x300 pixels for its size. You can use the original [500x500](https://drive.google.com/drive/folders/1aSieLIgliv50JfldgAB3M39Mb0fccjsU?usp=sharing) or [300x300](https://drive.google.com/drive/folders/196ljPKGIgkISJTgDtZYB-0Ic---3ohiq?usp=sharing) icons, or you can create new images.
 
 - `readme.md` file: This file contains a description of the files (for the repository purpose only) where the purpose of the Layouts is briefly explained and each of its buttons (its icons and their meaning). You can see an example `here`(insert link when already exist an example). 
 
@@ -56,4 +56,6 @@ It contains the following data:
 - `repo` says the repository's name where the layouts are.
 - `branch` says in which branch the layouts are.
 
-Finally, the `README.md` file describes the repository and its purpose, besides, contains an index that points to each `readme.md` of each Layouts within the repository.  
+Finally, the `README.md` file describes the repository and its purpose, besides, contains an index that points to each `readme.md` of each Layouts within the repository. 
+ 
+> ⚠️ **NOTE:** OSMTracker is case-sensitive with default folder and file names, so make sure to use `'metadata'`, `'README'`, and `'_icons'` exactly as shown.
